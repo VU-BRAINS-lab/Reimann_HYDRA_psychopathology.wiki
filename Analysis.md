@@ -8,9 +8,6 @@
 ### HYDRA Analysis
 1. Download MatLab scripts from [this wiki](https://github.com/evarol/HYDRA). This wiki includes necessary steps and instructions for running HYDRA
 
-2. When data is finished processing, use Adjusted Rand Index (ARI) to determine the most stable number of clusters (Highest ARI).
-
-
 ### Data Prep and Analyses
 1. Use [HYDRA_DataPrep.Rmd](https://github.com/VU-BRAINS-lab/Reimann_HYDRA_psychopathology/blob/main/HYDRA_DataPrep.Rmd) to merge in cluster assignments from Hydra, as well as bifactor scores.
 
