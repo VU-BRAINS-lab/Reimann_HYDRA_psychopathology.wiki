@@ -1,1 +1,1 @@
-Welcome to the Reimann_HYDRA wiki!
+Welcome to the Reimann_HYDRA_psychopathology wiki! 
