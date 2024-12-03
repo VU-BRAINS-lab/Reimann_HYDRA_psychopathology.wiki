@@ -1,5 +1,5 @@
 ### Cluster Performance, Gaussian Mixture Modeling (GMM), and Data Prep
-1. Identify optimal number of clusters found within the general psychopathology scores calculated in [here](EvaluatingClusterPerformance.py).
+1. Identify optimal number of clusters found within the general psychopathology scores calculated in [here](https://github.com/VU-BRAINS-lab/Reimann_HYDRA_psychopathology/blob/main/EvaluatingClusterPerformance.py).
 
 2.  Employ [Gaussian Mixture Modeling (GMM)](https://github.com/VU-BRAINS-lab/Reimann_HYDRA/blob/main/GMMDataPrep.Rmd) to cluster general psychopathology data points into groups based on their probability of belonging to different components (with the optimal number of components determined in step above). Results determined control and patient statuses. 
 
